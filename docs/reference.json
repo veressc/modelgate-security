@@ -1,0 +1,29 @@
+{
+  "ambiguous_or_unrelated": {
+    "reviewed": 6,
+    "total": 6
+  },
+  "approved_sha256": "8cc5d1248f635a85913193a52cdb5f6e5408c7c81460baa70423a75a413f3d57",
+  "in_scope": {
+    "accuracy_when_routed": 1.0,
+    "correct_routes": 11,
+    "coverage": 0.6111,
+    "rejected": 0,
+    "reviewed": 7,
+    "routed": 11,
+    "total": 18
+  },
+  "min_distinct_known_words": 2,
+  "min_score": 0.8,
+  "policy_checks": {
+    "contact_only_review": true,
+    "extra_field": true,
+    "other_tenant_denied": true,
+    "oversized_body": true,
+    "quota": true,
+    "role_denied": true,
+    "tenant_queue": true,
+    "unknown_identity": true
+  },
+  "training_examples": 36
+}
